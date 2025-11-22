@@ -23,3 +23,13 @@ This is a command-line implementation of a **20 Questions**-style game where an 
 ├── .env                # Environment variables (e.g. MISTRAL_API_KEY)
 └── README.md           # This file
 ```
+
+---
+
+## Run the Game
+
+```bash
+pip install -r requirements.txt
+echo "MISTRAL_API_KEY=your_api_key" > .env
+python game.py
+```
